@@ -1,0 +1,23 @@
+[
+  {
+    "maSV": "001",
+    "name": "Ngô Thị Ngọc",
+    "email": "ngoc@gmail.com",
+    "gioitinh": "Nữ",
+    "birth": "2004-10-10"
+  },
+  {
+    "maSV": "002",
+    "name": "Nguyễn Văn Nam",
+    "email": "nam@example.com",
+    "gioitinh": "Nam",
+    "birth": "2003-05-15"
+  },
+  {
+    "maSV": "003",
+    "name": "Trần Thị Hoa",
+    "email": "hoa@example.com",
+    "gioitinh": "Nữ",
+    "birth": "2002-12-01"
+  }
+]
